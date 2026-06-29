@@ -35,7 +35,7 @@ function ListaPrenotazioni({ prenotazioni }: ListaPrenotazioniProps) {
             <TableRow key={p.id}>
               <TableCell>{p.sala_nome}</TableCell>
               <TableCell>{p.prenotante}</TableCell>
-              <TableCell>{p.data}</TableCell>
+              <TableCell>{p.data.split("-").reverse().join("/")}</TableCell>
               <TableCell>
                 {p.inizio} – {p.fine}
               </TableCell>
